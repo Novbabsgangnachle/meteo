@@ -1,0 +1,46 @@
+database:
+  url: jdbc:postgresql://localhost:5433/meteo
+  user: meteo
+  password: meteo
+
+ingestion:
+  startDate: "2015-01-01"
+  endDate: "2024-12-31"
+
+cities:
+  - name: "Москва"
+    latitude: 55.7558
+    longitude: 37.6173
+    country: "RU"
+    timezone: "Europe/Moscow"
+  - name: "Санкт-Петербург"
+    latitude: 59.9311
+    longitude: 30.3609
+    country: "RU"
+    timezone: "Europe/Moscow"
+  - name: "Новосибирск"
+    latitude: 55.0084
+    longitude: 82.9357
+    country: "RU"
+    timezone: "Asia/Novosibirsk"
+  - name: "Сочи"
+    latitude: 43.5855
+    longitude: 39.7231
+    country: "RU"
+    timezone: "Europe/Moscow"
+  - name: "Екатеринбург"
+    latitude: 56.8389
+    longitude: 60.6057
+    country: "RU"
+    timezone: "Asia/Yekaterinburg"
+
+analysis:
+  precipitationThresholdMm: 10.0
+  anomalySigma: 2.5
+  seasonalWindowDays: 7
+
+forecast:
+  horizonDays: 14
+  movingAverageWindow: 7
+  exponentialAlpha: 0.3
+  regressionWindowDays: 45

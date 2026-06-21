@@ -1,0 +1,9 @@
+target/
+out/
+logs/
+*.log
+*.pdf
+.git/
+docs/
+*.md
+md2docx.py
